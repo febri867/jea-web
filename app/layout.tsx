@@ -1,0 +1,4 @@
+import type { Metadata } from 'next';
+import './globals.css';
+export const metadata: Metadata = { metadataBase: new URL('https://jeakaryagroup.com'), title: { default: 'Jea Karya Group | Indonesian Coconut Products Exporter', template: '%s | Jea Karya Group' }, description: 'Indonesia-based supplier of coconut coir fiber, cocopeat, coco coir blocks, coco fiber pots, copra and coconut raw materials for global buyers.', applicationName: 'Jea Karya Group', robots: { index: true, follow: true }, openGraph: { type: 'website', siteName: 'Jea Karya Group', title: 'Jea Karya Group | Indonesian Coconut Products Exporter', description: 'Indonesian coconut products for global industries.' } };
+export default function RootLayout({children}:{children:React.ReactNode}) { return <html lang="en"><body>{children}</body></html> }
