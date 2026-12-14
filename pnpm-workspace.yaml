@@ -1,1 +1,6 @@
+
 minimumReleaseAge: 4320
+
+overrides:
+  "next>caniuse-lite": "1.0.30001832"
+  "@tailwindcss/postcss>postcss": "8.5.34"
